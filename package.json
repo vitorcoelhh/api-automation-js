@@ -1,0 +1,24 @@
+{
+  "name": "qa-api-supertest-js",
+  "version": "1.0.0",
+  "description": "Projeto de automacao de testes de API com JavaScript, Mocha, Chai e SuperTest",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --timeout 10000 \"test/api/**/*.spec.js\"",
+    "test:report": "mocha --timeout 10000 --reporter spec \"test/api/**/*.spec.js\""
+  },
+  "keywords": [
+    "qa",
+    "api-testing",
+    "supertest",
+    "mocha",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "chai": "^4.5.0",
+    "mocha": "^10.8.2",
+    "supertest": "^7.1.4"
+  }
+}
